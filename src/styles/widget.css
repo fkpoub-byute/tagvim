@@ -1,0 +1,135 @@
+/* ROOZ Floating Desktop Widget Styles */
+
+.rz-widget-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: var(--rz-radius-panel);
+  background: var(--rz-surface);
+  color: var(--rz-text);
+  border: 1px solid var(--rz-border-strong);
+  box-shadow: var(--rz-shadow-elevated), var(--rz-glass-highlight);
+  backdrop-filter: blur(var(--rz-blur)) saturate(140%);
+  -webkit-backdrop-filter: blur(var(--rz-blur)) saturate(140%);
+  overflow: hidden;
+  user-select: none;
+  font-family: var(--rz-font);
+}
+
+.rz-widget-floating {
+  position: fixed;
+  z-index: 90;
+  max-width: calc(100vw - 24px);
+  max-height: calc(100vh - 24px);
+  resize: both;
+  overflow: auto;
+}
+
+.rz-widget-standalone-canvas {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 14px;
+}
+
+.rz-widget-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  cursor: grab;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rz-border);
+}
+
+.rz-widget-header:active {
+  cursor: grabbing;
+}
+
+.rz-widget-date-hero {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.rz-widget-big-day {
+  font-size: 2.3rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--rz-accent);
+}
+
+.rz-widget-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 2px;
+}
+
+.rz-widget-mini-cell {
+  height: 28px;
+  border: none;
+  background: transparent;
+  color: var(--rz-text);
+  border-radius: calc(var(--rz-radius-cell) - 2px);
+  font-size: 0.76rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.rz-widget-mini-cell:hover {
+  background: var(--rz-card-hover);
+}
+.rz-widget-mini-cell.is-outside {
+  opacity: 0.35;
+}
+.rz-widget-mini-cell.is-holiday {
+  color: var(--rz-holiday);
+  font-weight: 600;
+}
+.rz-widget-mini-cell.is-today {
+  background: var(--rz-accent);
+  color: var(--rz-accent-fg);
+  font-weight: 700;
+}
+.rz-widget-mini-cell.is-selected:not(.is-today) {
+  background: var(--rz-accent-soft);
+  color: var(--rz-accent);
+  font-weight: 700;
+}
+
+.rz-widget-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: var(--rz-radius-control);
+  background: var(--rz-card-hover);
+  font-size: 0.8rem;
+}
+
+.rz-widget-icon-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--rz-text-muted);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.rz-widget-icon-btn:hover {
+  background: var(--rz-card-hover);
+  color: var(--rz-text);
+}
+.rz-widget-icon-btn.is-active {
+  color: var(--rz-accent);
+  background: var(--rz-accent-soft);
+}

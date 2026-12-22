@@ -1,0 +1,130 @@
+/* ROOZ Design System — Base Tokens & Typography */
+
+:root {
+  --rz-canvas: #eff2f7;
+  --rz-ambient: none;
+  --rz-surface: rgba(246, 248, 251, 0.92);
+  --rz-surface-solid: #f6f8fb;
+  --rz-card: rgba(255, 255, 255, 0.96);
+  --rz-card-hover: rgba(15, 23, 42, 0.04);
+  --rz-text: #1a1d21;
+  --rz-text-muted: #5a606a;
+  --rz-accent: #0f766e;
+  --rz-accent-fg: #ffffff;
+  --rz-accent-soft: rgba(15, 118, 110, 0.12);
+  --rz-holiday: #be123c;
+  --rz-holiday-soft: rgba(190, 18, 60, 0.1);
+  --rz-event-default: #0f766e;
+  --rz-border: rgba(0, 0, 0, 0.09);
+  --rz-border-strong: rgba(15, 23, 42, 0.18);
+  --rz-glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  --rz-blur: 14px;
+  --rz-radius-card: 12px;
+  --rz-radius-panel: 14px;
+  --rz-radius-control: 8px;
+  --rz-radius-cell: 8px;
+  --rz-shadow-card: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --rz-shadow-elevated: 0 12px 32px rgba(15, 23, 42, 0.12);
+  --rz-font: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif;
+  --rz-font-scale: 1;
+  --rz-motion-ms: 160ms;
+  --rz-ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --rz-sidebar-w: 272px;
+  --rz-header-h: 62px;
+}
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: calc(15px * var(--rz-font-scale));
+    direction: rtl;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--rz-font);
+    color: var(--rz-text);
+    background-color: var(--rz-canvas);
+    background-image: var(--rz-ambient);
+    background-attachment: fixed;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  button, input, select, textarea {
+    font-family: inherit;
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--rz-accent);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Distinct scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--rz-border-strong);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--rz-text-muted);
+}
+
+/* Visually clean wallpaper presets for Widget Studio Live Preview */
+.rz-wallpaper-dusk {
+  background:
+    radial-gradient(at 15% 20%, #3b5978 0%, transparent 55%),
+    radial-gradient(at 85% 25%, #6b4b6b 0%, transparent 50%),
+    radial-gradient(at 60% 90%, #1d3549 0%, transparent 60%),
+    #141e2e;
+}
+.rz-wallpaper-frost {
+  background:
+    radial-gradient(at 20% 10%, #bae6fd 0%, transparent 50%),
+    radial-gradient(at 80% 30%, #dbeafe 0%, transparent 52%),
+    radial-gradient(at 45% 95%, #cbd5e1 0%, transparent 55%),
+    #e2e8f0;
+}
+.rz-wallpaper-emerald {
+  background:
+    radial-gradient(at 20% 15%, #0f5132 0%, transparent 52%),
+    radial-gradient(at 85% 80%, #14532d 0%, transparent 55%),
+    radial-gradient(at 65% 20%, #115e59 0%, transparent 48%),
+    #07251c;
+}
+.rz-wallpaper-midnight {
+  background:
+    radial-gradient(at 25% 18%, #1e293b 0%, transparent 50%),
+    radial-gradient(at 78% 75%, #312e81 0%, transparent 52%),
+    #090d16;
+}
+.rz-wallpaper-paper {
+  background:
+    linear-gradient(145deg, #f8fafc 0%, #e9edf3 55%, #f1f5f9 100%);
+}
+.rz-wallpaper-sunset {
+  background:
+    radial-gradient(at 18% 20%, #9a3412 0%, transparent 50%),
+    radial-gradient(at 82% 28%, #831843 0%, transparent 52%),
+    radial-gradient(at 50% 95%, #31152b 0%, transparent 58%),
+    #1e0f1c;
+}

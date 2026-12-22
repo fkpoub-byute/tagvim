@@ -1,0 +1,6 @@
+{
+  "name": "ROOZ (روز) — تقویم هوشمند ایرانی و ویجت دسکتاپ",
+  "description": "تقویم حرفه‌ای هجری شمسی، میلادی و هجری قمری با ویجت دسکتاپ شناور، ۱۰ سبک بصری، استودیوی شخصی‌سازی تم و تم‌های هوشمند فصلی و مناسبتی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

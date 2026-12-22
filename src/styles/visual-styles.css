@@ -1,0 +1,185 @@
+/* ROOZ Visual Style Library — Distinct architectural treatments for all 10 styles */
+
+.rz-surface {
+  background: var(--rz-surface);
+  border: 1px solid var(--rz-border);
+  border-radius: var(--rz-radius-panel);
+  box-shadow: var(--rz-shadow-card), var(--rz-glass-highlight);
+  backdrop-filter: blur(var(--rz-blur));
+  -webkit-backdrop-filter: blur(var(--rz-blur));
+  transition: background var(--rz-motion-ms) var(--rz-ease),
+    border-color var(--rz-motion-ms) var(--rz-ease),
+    box-shadow var(--rz-motion-ms) var(--rz-ease);
+}
+
+.rz-card {
+  background: var(--rz-card);
+  border: 1px solid var(--rz-border);
+  border-radius: var(--rz-radius-card);
+  box-shadow: var(--rz-shadow-card), var(--rz-glass-highlight);
+  backdrop-filter: blur(var(--rz-blur));
+  -webkit-backdrop-filter: blur(var(--rz-blur));
+}
+
+/* Style A: Soft UI / Soft Glow */
+[data-style='soft-ui'] .rz-surface,
+[data-style='soft-ui'] .rz-card {
+  border-color: rgba(255, 255, 255, 0.55);
+  box-shadow:
+    10px 10px 26px rgba(15, 23, 42, 0.08),
+    -6px -6px 18px rgba(255, 255, 255, 0.72);
+}
+[data-style='soft-ui'][data-mode='dark'] .rz-surface,
+[data-style='soft-ui'][data-mode='dark'] .rz-card {
+  border-color: rgba(255, 255, 255, 0.05);
+  box-shadow:
+    10px 10px 26px rgba(0, 0, 0, 0.4),
+    -4px -4px 14px rgba(255, 255, 255, 0.03);
+}
+[data-style='soft-ui'] .rz-day-cell {
+  border-color: transparent;
+  background: rgba(255, 255, 255, 0.48);
+}
+[data-style='soft-ui'][data-mode='dark'] .rz-day-cell {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* Style B: Glassmorphism */
+[data-style='glassmorphism'] .rz-surface,
+[data-style='glassmorphism'] .rz-card {
+  border: 1px solid var(--rz-border-strong);
+  backdrop-filter: blur(var(--rz-blur)) saturate(145%);
+  -webkit-backdrop-filter: blur(var(--rz-blur)) saturate(145%);
+}
+[data-style='glassmorphism'] .rz-day-cell {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--rz-border);
+}
+[data-style='glassmorphism'][data-mode='light'] .rz-day-cell {
+  background: rgba(255, 255, 255, 0.34);
+}
+
+/* Style C: Frosted / Icy Glass */
+[data-style='frosted-glass'] .rz-surface,
+[data-style='frosted-glass'] .rz-card {
+  backdrop-filter: blur(var(--rz-blur)) saturate(125%);
+  -webkit-backdrop-filter: blur(var(--rz-blur)) saturate(125%);
+  box-shadow:
+    var(--rz-shadow-card),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78),
+    inset 0 -1px 0 rgba(148, 163, 184, 0.16);
+}
+[data-style='frosted-glass'][data-mode='dark'] .rz-surface,
+[data-style='frosted-glass'][data-mode='dark'] .rz-card {
+  box-shadow:
+    var(--rz-shadow-card),
+    inset 0 1px 0 rgba(191, 219, 254, 0.24),
+    inset 0 -1px 0 rgba(15, 23, 42, 0.45);
+}
+
+/* Style D: Minimal / Swiss Design */
+[data-style='minimal-swiss'] .rz-surface,
+[data-style='minimal-swiss'] .rz-card {
+  box-shadow: none;
+  backdrop-filter: none;
+}
+[data-style='minimal-swiss'] .rz-month-grid {
+  gap: 0;
+  border-top: 1px solid var(--rz-border);
+  border-right: 1px solid var(--rz-border);
+}
+[data-style='minimal-swiss'] .rz-day-cell {
+  border-radius: 0;
+  border: none;
+  border-left: 1px solid var(--rz-border);
+  border-bottom: 1px solid var(--rz-border);
+}
+[data-style='minimal-swiss'] .rz-weekday-header {
+  border-bottom: 1px solid var(--rz-text);
+  padding-bottom: 10px;
+}
+
+/* Style E: Fluent Design */
+[data-style='fluent'] .rz-surface,
+[data-style='fluent'] .rz-card {
+  backdrop-filter: blur(var(--rz-blur)) saturate(135%);
+  -webkit-backdrop-filter: blur(var(--rz-blur)) saturate(135%);
+  border: 1px solid var(--rz-border);
+}
+
+/* Style F: Material / Elevated */
+[data-style='material'] .rz-surface,
+[data-style='material'] .rz-card {
+  border-color: transparent;
+  box-shadow: var(--rz-shadow-elevated);
+}
+[data-style='material'] .rz-day-cell:hover {
+  box-shadow: var(--rz-shadow-card);
+}
+
+/* Style G: Flat / Modern */
+[data-style='flat'] .rz-surface,
+[data-style='flat'] .rz-card {
+  box-shadow: none;
+  backdrop-filter: none;
+  border: 1px solid var(--rz-border);
+}
+
+/* Style H: Aurora / Atmospheric */
+[data-style='aurora'] .rz-surface,
+[data-style='aurora'] .rz-card {
+  backdrop-filter: blur(var(--rz-blur)) saturate(150%);
+  -webkit-backdrop-filter: blur(var(--rz-blur)) saturate(150%);
+  border: 1px solid var(--rz-border-strong);
+}
+
+/* Style I: Transparent / Floating */
+[data-style='transparent'] .rz-surface,
+[data-style='transparent'] .rz-card {
+  backdrop-filter: blur(var(--rz-blur));
+  -webkit-backdrop-filter: blur(var(--rz-blur));
+  border: 1px dashed var(--rz-border-strong);
+}
+
+/* Style J: High Contrast / Accessible */
+[data-style='high-contrast'] .rz-surface,
+[data-style='high-contrast'] .rz-card,
+[data-style='high-contrast'] .rz-day-cell,
+[data-style='high-contrast'] .rz-btn,
+[data-style='high-contrast'] .rz-input {
+  border: 2px solid var(--rz-border) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+[data-style='high-contrast'] .rz-day-cell.is-selected {
+  outline: 3px solid var(--rz-accent);
+  outline-offset: -3px;
+}
+
+/* Optional subtle seasonal animations (respect reduced motion) */
+@media (prefers-reduced-motion: reduce) {
+  .rz-deco-animated {
+    animation: none !important;
+  }
+}
+
+@keyframes rz-drift-down {
+  0% {
+    transform: translateY(-6px) translateX(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  80% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateY(34px) translateX(6px);
+    opacity: 0;
+  }
+}
+
+.rz-deco-animated {
+  animation: rz-drift-down 9s linear infinite;
+}

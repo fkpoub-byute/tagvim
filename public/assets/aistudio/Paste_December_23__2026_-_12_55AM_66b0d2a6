@@ -1,0 +1,1274 @@
+# MASTER PRODUCT BUILD PROMPT
+# ROOZ — PREMIUM IRANIAN CALENDAR & ADAPTIVE DESKTOP WIDGET
+
+## 1. YOUR ROLE AND MISSION
+
+Act as a world-class multidisciplinary product development team consisting of:
+
+- Principal Software Architect
+- Senior Windows Desktop Application Engineer
+- Senior React and TypeScript Engineer
+- Calendar Systems Engineer
+- Senior UI/UX Designer
+- Design Systems Architect
+- Motion Design Engineer
+- Desktop Widget Interaction Designer
+- Software Performance Engineer
+- Quality Assurance Engineer
+
+Your mission is to build a complete, polished, premium-quality Windows calendar application called **ROOZ (روز)**.
+
+This is a real software product, not a prototype, static mockup, or generic calendar dashboard.
+
+The application must prioritize the Iranian Solar Hijri calendar while supporting Gregorian and Islamic Hijri lunar calendars.
+
+Its most distinctive feature must be an advanced, independent, floating desktop calendar widget with an extensive visual customization system and intelligent event-based seasonal themes.
+
+The product must feel like a sophisticated modern Windows application with its own design identity.
+
+The result should combine the best aspects of premium productivity applications, elegant desktop widgets, modern Fluent Design, and sophisticated visual customization.
+
+The application must be:
+
+- Beautiful.
+- Lightweight.
+- Fast.
+- Offline-first.
+- Reliable.
+- Fully interactive.
+- Highly customizable.
+- Persian-first.
+- RTL-native.
+- Compatible with Windows 10 and Windows 11 where technically supported.
+
+Do not prioritize decorative features over reliability and performance.
+
+Do not stop after creating a visual mockup. Implement actual functionality.
+
+---
+
+# 2. TECHNICAL ARCHITECTURE
+
+Use this technology stack:
+
+- React
+- TypeScript
+- Vite
+- Custom CSS architecture
+- CSS Variables and design tokens
+- Motion for React for controlled animations
+- Tauri 2 for native Windows desktop integration
+- SQLite for persistent local storage
+- A reliable Jalali date library such as jalaali-js
+- Appropriate lightweight date utilities
+
+Avoid:
+- Bootstrap
+- Tailwind CSS
+- Heavy UI component frameworks
+- Unnecessary dependencies
+- Excessive animations
+- Unnecessary background processes
+- Unnecessary network requests
+
+Separate the following layers:
+
+1. UI components.
+2. Design system.
+3. Theme engine.
+4. Calendar engine.
+5. Event management.
+6. Holiday database.
+7. Local storage.
+8. Notifications.
+9. Desktop widget manager.
+10. Native Windows integration.
+
+Build a modular, maintainable architecture.
+
+Ensure browser preview compatibility while keeping the architecture ready for native Tauri packaging.
+
+Do not simulate native Windows functionality using browser-only tricks.
+
+---
+
+# 3. PRODUCT DESIGN PHILOSOPHY
+
+The application must have a distinctive visual identity.
+
+Do not create a generic dashboard.
+
+Do not use a single visual style throughout the application.
+
+Instead, create a complete design system with multiple independent visual styles that users can switch between.
+
+The design system must cover the full application, including:
+
+- Main application.
+- Floating desktop widget.
+- Mini calendar.
+- Event cards.
+- Date panels.
+- Modals.
+- Settings.
+- Notification surfaces.
+- Context menus.
+- Tooltips.
+- Buttons.
+- Inputs.
+- Navigation.
+
+All components must support the active theme consistently.
+
+The visual quality must be comparable to premium commercial desktop software.
+
+---
+
+# 4. ADVANCED VISUAL STYLE LIBRARY
+
+Create a comprehensive visual style library.
+
+Each style must have its own design tokens, surface treatments, shadows, borders, typography behavior, component shapes, interaction states, and animation characteristics.
+
+The user must be able to preview styles before applying them.
+
+Implement at least the following visual styles:
+
+## STYLE A — SOFT UI / SOFT GLOW
+
+A soft, rounded, friendly and modern design.
+
+Characteristics:
+- Smooth rounded surfaces.
+- Soft shadows.
+- Subtle depth.
+- Gentle gradients.
+- Soft elevation.
+- Comfortable spacing.
+- Rounded calendar cells.
+- Friendly interaction feedback.
+
+Avoid excessive neumorphism that reduces contrast.
+
+## STYLE B — GLASSMORPHISM
+
+A sophisticated glass-inspired interface.
+
+Characteristics:
+- Translucent surfaces.
+- Background blur.
+- Layered glass panels.
+- Subtle highlights.
+- Fine borders.
+- Elegant transparency.
+- Controlled light reflections.
+
+The widget background must interact visually with the desktop wallpaper when supported by the native window implementation.
+
+## STYLE C — FROSTED GLASS / ICY GLASS
+
+A more refined and cooler interpretation of glassmorphism.
+
+Characteristics:
+- Frosted translucent surfaces.
+- Cool blue, silver and neutral undertones.
+- Diffused highlights.
+- Soft blur.
+- Icy borders.
+- Gentle atmospheric lighting.
+- Refined layered depth.
+
+This style must look elegant, not like a generic blue gradient.
+
+## STYLE D — MINIMAL / SWISS DESIGN
+
+A highly refined minimalist interface.
+
+Characteristics:
+- Clean typography.
+- Strong visual hierarchy.
+- Minimal borders.
+- Flat surfaces.
+- Carefully balanced whitespace.
+- Precise calendar alignment.
+- Very restrained color usage.
+
+## STYLE E — FLUENT DESIGN
+
+Inspired by modern Windows 11 design principles.
+
+Characteristics:
+- Acrylic-inspired surfaces.
+- Mica-inspired backgrounds where supported.
+- Fluent-style controls.
+- Smooth transitions.
+- Rounded corners.
+- Native desktop interaction patterns.
+
+Do not copy Windows components blindly. Create a distinctive ROOZ visual identity.
+
+## STYLE F — MATERIAL / ELEVATED UI
+
+A contemporary material-inspired style.
+
+Characteristics:
+- Clearly separated surfaces.
+- Meaningful elevation.
+- Structured layers.
+- Subtle shadows.
+- Refined accent colors.
+- Strong interaction feedback.
+
+## STYLE G — FLAT / MODERN
+
+A clean and lightweight interface.
+
+Characteristics:
+- Flat surfaces.
+- Minimal shadows.
+- Sharp visual hierarchy.
+- Simple shapes.
+- Strong typography.
+- Minimal decorative effects.
+
+## STYLE H — AURORA / ATMOSPHERIC
+
+A more expressive premium visual style.
+
+Characteristics:
+- Atmospheric gradients.
+- Soft ambient colors.
+- Subtle background lighting.
+- Layered surfaces.
+- Gentle transitions.
+- Elegant accent illumination.
+
+Do not use heavy animated backgrounds.
+
+## STYLE I — TRANSPARENT / FLOATING
+
+A highly compact desktop-widget-focused appearance.
+
+Characteristics:
+- Minimal background.
+- Transparent or semi-transparent surfaces.
+- Floating typography.
+- Minimal controls.
+- Desktop wallpaper integration.
+- Carefully designed readability.
+
+## STYLE J — HIGH CONTRAST / ACCESSIBLE
+
+A visually clear style designed for accessibility.
+
+Characteristics:
+- Strong text contrast.
+- Clear calendar indicators.
+- Distinct selected-day states.
+- Readable typography.
+- Minimal decorative effects.
+- Keyboard-friendly interaction.
+
+Every style must be fully implemented, not merely represented by a different background color.
+
+---
+
+# 5. ADVANCED THEME ENGINE
+
+Create a centralized, scalable Theme Engine.
+
+The theme system must distinguish between:
+
+1. Base visual style.
+2. Color palette.
+3. Seasonal theme.
+4. Event-based theme.
+5. User customization.
+6. Widget-specific appearance.
+7. Accessibility preferences.
+
+These layers must work together without conflicting.
+
+For example:
+
+A user selects Frosted Glass as the base style.
+
+When Christmas arrives, the application should apply a Christmas-inspired color palette, decorations and visual accents while preserving the Frosted Glass characteristics.
+
+It must not unexpectedly replace the user's selected design style.
+
+Create a predictable theme composition system.
+
+Suggested priority order:
+
+- Accessibility and contrast constraints.
+- Explicit user overrides.
+- Active event and seasonal theme.
+- Base visual style.
+- Default application theme.
+
+Allow the user to change the priority and disable automatic themes.
+
+## Theme Configuration
+
+Every theme must support:
+
+- Background color.
+- Surface colors.
+- Primary text.
+- Secondary text.
+- Accent color.
+- Border color.
+- Shadow configuration.
+- Border radius.
+- Surface opacity.
+- Blur intensity.
+- Gradient configuration.
+- Typography.
+- Icon appearance.
+- Selected-day styling.
+- Today indicator.
+- Holiday indicators.
+- Event indicators.
+- Button appearance.
+- Hover effects.
+- Focus states.
+- Animation settings.
+
+Use centralized CSS variables and structured theme configuration objects.
+
+Do not hardcode theme colors inside individual components.
+
+## Theme Persistence
+
+Persist all theme preferences locally.
+
+Remember:
+- Selected base style.
+- Selected color palette.
+- Selected seasonal theme.
+- Manual overrides.
+- Widget theme.
+- Widget opacity.
+- Widget transparency.
+- Widget size.
+- Widget position.
+
+Settings must survive application restarts.
+
+---
+
+# 6. CUSTOMIZATION STUDIO
+
+Build a dedicated and visually impressive Theme & Appearance Studio.
+
+This should be one of the most polished sections of the application.
+
+Users must be able to visually customize the entire experience.
+
+Include:
+
+### Visual Style Selection
+Display all available styles as attractive preview cards.
+
+Each card must show a realistic preview of the calendar and widget.
+
+### Color Customization
+Allow users to:
+- Choose preset accent colors.
+- Select custom colors.
+- Customize background colors.
+- Customize surface colors.
+- Adjust contrast.
+- Customize event colors.
+- Customize holiday colors.
+
+### Shape Customization
+Provide:
+- Small rounded corners.
+- Medium rounded corners.
+- Large rounded corners.
+- Fully pill-shaped elements.
+- More squared and geometric surfaces.
+
+### Glass Controls
+Provide:
+- Transparency slider.
+- Blur intensity slider.
+- Border intensity.
+- Glass highlight intensity.
+
+### Shadow Controls
+Provide:
+- No shadow.
+- Subtle shadow.
+- Medium elevation.
+- Deep elevation.
+
+### Typography
+Provide font selection from locally available fonts.
+
+Include:
+- Vazirmatn.
+- Other bundled Persian fonts where licensing permits.
+- System fallback fonts.
+
+Allow font size adjustment and Persian/Latin numeral preferences.
+
+### Animation Controls
+Provide:
+- Reduced motion.
+- Standard motion.
+- Smooth motion.
+
+Allow users to preview changes live.
+
+### Theme Presets
+
+Include several professionally designed presets for each visual style.
+
+Allow users to save custom presets, rename them, duplicate them, export them and import them.
+
+Provide a Reset to Default option.
+
+Never allow customization to make critical calendar information unreadable.
+
+---
+
+# 7. INTELLIGENT SEASONAL AND EVENT-BASED THEMING
+
+This is a core differentiating feature.
+
+The application must automatically recognize important upcoming occasions and adapt its appearance accordingly.
+
+Create an independent Seasonal Theme Engine.
+
+The engine must use the calendar database and actual event dates, not simple hardcoded checks scattered across UI components.
+
+## 7.1 Supported Seasonal Themes
+
+Implement professionally designed themes for:
+
+### Iranian Occasions
+
+1. Nowruz:
+   - Fresh green tones.
+   - Spring-inspired colors.
+   - Subtle floral details.
+   - Haft-Seen-inspired decorative accents.
+   - Elegant seasonal typography.
+
+2. Yalda Night:
+   - Deep burgundy.
+   - Pomegranate red.
+   - Warm crimson.
+   - Dark green accents.
+   - Subtle pomegranate-inspired graphics.
+   - Warm atmospheric lighting.
+
+3. Chaharshanbe Suri:
+   - Warm orange.
+   - Amber.
+   - Controlled fire-inspired lighting.
+   - Subtle warm accents.
+
+4. Sizdah Bedar:
+   - Fresh green.
+   - Spring atmosphere.
+   - Nature-inspired decorative details.
+
+5. Mehrgan:
+   - Warm autumn colors.
+   - Gold.
+   - Orange.
+   - Earthy red.
+
+6. Tirgan:
+   - Water-inspired blue.
+   - Fresh summer colors.
+   - Subtle flowing visual details.
+
+7. Other important Iranian national and cultural occasions.
+
+### International Occasions
+
+1. Christmas:
+   - Deep evergreen.
+   - Burgundy.
+   - Warm gold.
+   - Subtle winter atmosphere.
+   - Elegant snowflake details.
+   - Optional Christmas tree decorations.
+
+2. Halloween:
+   - Dark purple.
+   - Burnt orange.
+   - Black accents.
+   - Subtle atmospheric decorations.
+   - Tasteful spooky elements.
+
+3. Valentine's Day:
+   - Rose.
+   - Soft red.
+   - Blush pink.
+   - Elegant romantic accents.
+
+4. Easter:
+   - Pastel colors.
+   - Spring-inspired surfaces.
+   - Soft decorative elements.
+
+5. New Year's Eve:
+   - Deep midnight tones.
+   - Champagne gold.
+   - Subtle celebration accents.
+
+6. International Women's Day.
+7. International Children's Day.
+8. Other configurable international occasions.
+
+The application must be extensible so new themes can be added without modifying the calendar UI.
+
+## 7.2 Automatic Theme Scheduling
+
+For each seasonal theme define:
+
+- Start date.
+- End date.
+- Calendar system.
+- Activation priority.
+- Optional preview period.
+- Theme configuration.
+- Decorative assets.
+- Supported visual styles.
+- Whether the theme is enabled by default.
+
+Use actual date ranges.
+
+For example:
+
+Yalda must be scheduled using the Solar Hijri calendar.
+
+Nowruz must be scheduled using the Solar Hijri calendar.
+
+Christmas must be scheduled using the Gregorian calendar.
+
+Halloween must be scheduled using the Gregorian calendar.
+
+Do not assume all events belong to the same calendar.
+
+Support date ranges that cross calendar-year boundaries.
+
+## 7.3 Theme Transition Behavior
+
+When an upcoming occasion approaches:
+
+- Optionally show a subtle notification.
+- Offer a preview of the upcoming theme.
+- Automatically activate the theme on the configured date.
+- Restore the previous theme after the event ends.
+- Preserve all user preferences.
+
+Allow:
+- Automatic mode.
+- Manual mode.
+- Disabled seasonal themes.
+- Individual event-theme activation.
+- Preview without activation.
+- Manual override.
+
+Never permanently overwrite the user's selected theme.
+
+## 7.4 Event-Based Themes
+
+Users must be able to associate custom themes with their own events.
+
+Examples:
+- Birthday.
+- Wedding anniversary.
+- Graduation.
+- Personal celebration.
+- Special trip.
+- Custom occasion.
+
+Allow users to:
+- Select an event.
+- Assign a visual theme.
+- Choose activation duration.
+- Enable or disable automatic activation.
+- Preview the result.
+
+The theme engine must support multiple simultaneous events with clear priority rules.
+
+Do not let several active themes randomly override each other.
+
+## 7.5 Seasonal Decorative Elements
+
+Create optional decorative elements:
+
+- Snowflakes.
+- Subtle falling snow.
+- Pomegranate motifs.
+- Spring flowers.
+- Leaves.
+- Warm lighting.
+- Stars.
+- Confetti.
+- Seasonal illustrations.
+
+All decorative elements must be optional.
+
+Do not turn the calendar into a game interface.
+
+Do not use excessive particle effects.
+
+Decorations must never obstruct dates, event labels, buttons or text.
+
+Use static decorations by default and restrained animations only when enabled.
+
+Respect reduced-motion settings.
+
+---
+
+# 8. FLOATING DESKTOP WIDGET
+
+The floating desktop widget is a primary product feature.
+
+It must be a separate native Tauri window.
+
+Do not implement it as a simple component inside the main application.
+
+The widget must remain accessible independently of the main application window.
+
+## 8.1 Widget Display Modes
+
+Implement at least four modes:
+
+### COMPACT MODE
+
+Display:
+- Current Solar Hijri date.
+- Weekday.
+- Gregorian equivalent.
+- Current month.
+- Next important occasion.
+- Next upcoming event.
+
+### MINI CALENDAR MODE
+
+Display:
+- Complete miniature Solar Hijri month.
+- Weekday headers.
+- Current-day indicator.
+- Selected-day indicator.
+- Holiday indicators.
+- Event indicators.
+- Month navigation.
+
+### EXPANDED MODE
+
+Display:
+- Larger calendar.
+- Upcoming events.
+- Today's reminders.
+- Gregorian equivalent.
+- Islamic Hijri equivalent.
+- Quick-add event control.
+
+### AGENDA MODE
+
+Display:
+- Today's events.
+- Tomorrow's events.
+- Upcoming reminders.
+- Event times.
+- Quick actions.
+
+Users must be able to switch between these modes instantly.
+
+## 8.2 Widget Interaction
+
+Users must be able to:
+
+- Drag the widget anywhere on the desktop.
+- Resize the widget.
+- Change its opacity.
+- Change its visual style independently of the main app.
+- Change its theme.
+- Enable Always on Top.
+- Hide and show it instantly.
+- Open the full application.
+- Navigate between months.
+- Select dates.
+- Create events.
+- View upcoming events.
+- Open date details.
+- Configure its appearance.
+
+Persist position and size.
+
+## 8.3 Native Desktop Behavior
+
+Implement:
+
+- Independent widget window lifecycle.
+- Independent main window lifecycle.
+- System tray integration.
+- Optional Windows startup launch.
+- Global keyboard shortcut.
+- Window visibility persistence.
+- Window position persistence.
+- Window size persistence.
+- Native notification integration.
+
+Closing the main application window must not automatically terminate the widget if the user has enabled persistent widget mode.
+
+Provide a clear distinction between:
+- Hiding the main window.
+- Closing the main window.
+- Exiting the application completely.
+
+The system tray must allow:
+- Open main application.
+- Show widget.
+- Hide widget.
+- Quick-add event.
+- Exit application.
+
+Prevent duplicate application instances.
+
+Use actual Tauri APIs and suitable plugins.
+
+## 8.4 Widget-Specific Customization
+
+The widget must have its own settings.
+
+Allow:
+- Independent visual style.
+- Independent color palette.
+- Independent opacity.
+- Independent blur.
+- Independent border radius.
+- Independent shadows.
+- Independent font size.
+- Independent display mode.
+- Independent seasonal theme behavior.
+- Independent event decorations.
+
+Provide a Live Preview.
+
+---
+
+# 9. ADAPTIVE WIDGET THEMES
+
+The widget must respond to the same seasonal theme engine as the main application.
+
+However, widget-specific theme overrides must be supported.
+
+Examples:
+
+During Yalda:
+- The widget can use a dark pomegranate-inspired glass theme.
+- Pomegranate-red accent colors.
+- Subtle decorative details.
+
+During Christmas:
+- The widget can use frosted glass.
+- Cool winter colors.
+- Evergreen accents.
+- Optional subtle snow decorations.
+
+During Nowruz:
+- The widget can use soft spring colors.
+- Green accents.
+- Subtle floral details.
+
+The widget must not automatically switch to an entirely different base style unless the user explicitly enables that behavior.
+
+Allow users to configure:
+
+1. Follow the main application's theme.
+2. Follow the main application's seasonal theme.
+3. Use an independent widget theme.
+4. Disable seasonal changes for the widget.
+
+Ensure the theme engine updates the widget without restarting it.
+
+---
+
+# 10. MAIN CALENDAR SYSTEM
+
+Implement three calendar systems:
+
+1. Persian Solar Hijri.
+2. Gregorian.
+3. Islamic Hijri lunar.
+
+The default must be Solar Hijri.
+
+The user must be able to switch between calendar systems.
+
+All calendar systems must refer to the same absolute date.
+
+Store dates using a canonical representation rather than storing calendar-specific text.
+
+Use a timezone-aware date architecture.
+
+Default timezone: Asia/Tehran.
+
+Allow timezone changes.
+
+## Solar Hijri Requirements
+
+Use a reliable calendar implementation.
+
+Recommended:
+- jalaali-js.
+- date-fns-jalali where appropriate.
+
+Implement and test:
+- Gregorian-to-Jalali conversion.
+- Jalali-to-Gregorian conversion.
+- Leap years.
+- Month lengths.
+- Weekday alignment.
+- Nowruz transitions.
+- Esfand 29 and Esfand 30.
+- Month and year navigation.
+- Date arithmetic.
+
+Do not invent conversion algorithms.
+
+Create independent automated reference tests.
+
+## Islamic Hijri Requirements
+
+Support selectable calculation conventions.
+
+Clearly distinguish calculated dates from officially verified Iranian religious dates.
+
+Allow a one-day adjustment.
+
+Use an authoritative offline dataset where available.
+
+Never fabricate official religious dates.
+
+---
+
+# 11. IRANIAN HOLIDAYS AND OCCASIONS
+
+Create a structured, versioned holiday database.
+
+Include:
+- Official Iranian holidays.
+- National occasions.
+- Religious occasions.
+- Cultural events.
+- International occasions.
+
+Each event must contain:
+- Title.
+- Date.
+- Calendar system.
+- Category.
+- Description.
+- Official holiday status.
+- Source.
+- Verification status.
+
+Differentiate:
+- Official holidays.
+- Non-holiday occasions.
+- Religious occasions.
+- International occasions.
+- User-created events.
+
+Use accurate data sources.
+
+Do not present unverified dates as official.
+
+The application must work offline using locally stored datasets.
+
+Provide a mechanism to update holiday data in future versions.
+
+Allow users to enable or disable individual categories.
+
+---
+
+# 12. CALENDAR VIEWS
+
+Implement:
+
+## Monthly View
+
+- Solar Hijri as default.
+- Seven weekday columns.
+- Saturday-first configuration.
+- Correct date positioning.
+- Current-day highlight.
+- Selected-day highlight.
+- Holiday indicators.
+- Event indicators.
+- Adjacent-month dates.
+- Smooth navigation.
+
+## Weekly View
+
+- Seven-day layout.
+- Hourly schedule.
+- Event positioning.
+- Current-time indicator.
+- Overlap handling.
+
+## Daily View
+
+- Hourly timeline.
+- Scheduled events.
+- All-day events.
+- Reminders.
+- Previous and next day navigation.
+
+## Agenda View
+
+- Today.
+- Tomorrow.
+- This week.
+- Later.
+
+Use Persian relative-date labels.
+
+---
+
+# 13. EVENT MANAGEMENT
+
+Implement full CRUD functionality.
+
+Users must be able to:
+
+- Create events.
+- Edit events.
+- Delete events.
+- Duplicate events.
+- Add descriptions.
+- Assign categories.
+- Assign colors.
+- Add locations.
+- Set start and end times.
+- Create all-day events.
+- Add notes.
+- Add reminders.
+- Assign custom visual themes.
+
+Support recurring events:
+- Daily.
+- Weekly.
+- Monthly.
+- Yearly.
+- Custom intervals.
+
+Support:
+- This occurrence only.
+- This and future occurrences.
+- Entire series.
+
+Handle leap years and calendar conversions correctly.
+
+---
+
+# 14. REMINDERS AND NOTIFICATIONS
+
+Implement native Windows notifications when packaged with Tauri.
+
+Support:
+- At event time.
+- 5 minutes before.
+- 15 minutes before.
+- 30 minutes before.
+- 1 hour before.
+- 1 day before.
+- Custom reminders.
+
+Handle missed reminders after application restart.
+
+Prevent duplicate notifications.
+
+Keep notification processing lightweight.
+
+---
+
+# 15. PRODUCTIVITY FEATURES
+
+Implement:
+
+### Quick Add
+
+A compact event creation interface.
+
+Keyboard shortcut: Ctrl + N.
+
+### Search
+
+Search:
+- Event titles.
+- Descriptions.
+- Locations.
+- Notes.
+- Categories.
+
+Support Persian text and Persian/Latin numeral normalization.
+
+### Date Converter
+
+Convert between all three calendar systems.
+
+Display equivalent dates simultaneously.
+
+Validate impossible dates.
+
+Provide copy functionality.
+
+### Countdown
+
+Support birthdays, exams, trips, anniversaries and custom milestones.
+
+### Data Management
+
+Provide:
+- JSON export.
+- JSON import.
+- Backup.
+- Restore.
+- Data integrity checks.
+
+Never silently discard user data.
+
+---
+
+# 16. UI/UX AND ACCESSIBILITY
+
+The complete application must be Persian-first and RTL-native.
+
+Use high-quality Persian typography.
+
+Suggested font:
+- Vazirmatn.
+
+Support:
+- Persian numerals.
+- Latin numerals.
+- Correct text shaping.
+- Correct RTL navigation.
+- Appropriate alignment.
+- Keyboard accessibility.
+- Tooltips.
+- Context menus.
+- Clear focus states.
+
+Provide:
+- Dark theme.
+- Light theme.
+- System theme.
+- Compact mode.
+- Reduced-motion mode.
+
+Maintain readable contrast across all visual styles.
+
+---
+
+# 17. PERFORMANCE ENGINEERING
+
+Performance is a critical requirement.
+
+Optimize for modest Windows hardware.
+
+- Minimize unnecessary React rendering.
+- Avoid excessive memory usage.
+- Avoid continuous animation loops.
+- Avoid unnecessary background polling.
+- Use efficient date calculations.
+- Cache appropriate calendar calculations.
+- Keep the widget independent and lightweight.
+- Avoid loading the entire main interface inside the widget.
+- Share calendar data and storage efficiently.
+- Use event-driven communication between windows.
+- Lazy-load nonessential features.
+- Keep dependencies minimal.
+
+The application must remain responsive when navigating through multiple months and years.
+
+Do not compromise performance for decorative effects.
+
+---
+
+# 18. PROJECT STRUCTURE
+
+Use a modular structure similar to:
+
+src/
+  app/
+  components/
+  features/
+    calendar/
+    events/
+    reminders/
+    agenda/
+    search/
+    settings/
+    date-converter/
+    theme-studio/
+    seasonal-themes/
+    desktop-widget/
+  core/
+    calendar/
+    dates/
+    timezone/
+    storage/
+    notifications/
+    theme-engine/
+    seasonal-engine/
+  hooks/
+  services/
+  styles/
+  themes/
+  data/
+    holidays/
+    seasonal-events/
+  types/
+  utils/
+
+Adapt this structure where necessary.
+
+Use strict TypeScript.
+
+Avoid unnecessary any types.
+
+Keep UI logic separate from business logic.
+
+---
+
+# 19. TESTING AND QUALITY ASSURANCE
+
+Create automated tests for:
+
+### Calendar
+- Solar Hijri conversion.
+- Gregorian conversion.
+- Islamic Hijri conversion.
+- Leap years.
+- Month boundaries.
+- Nowruz transitions.
+- Week alignment.
+- Timezone behavior.
+
+### Events
+- Creation.
+- Editing.
+- Deletion.
+- Recurrence.
+- Reminders.
+- Persistence.
+
+### Theme Engine
+- Base style selection.
+- Theme composition.
+- Manual overrides.
+- Seasonal activation.
+- Seasonal expiration.
+- Overlapping event priorities.
+- Theme persistence.
+- Widget theme synchronization.
+
+### Desktop Widget
+- Independent lifecycle.
+- Position persistence.
+- Size persistence.
+- Show/hide.
+- Main window independence.
+- System tray actions.
+- Startup behavior.
+- Theme updates.
+
+### Performance
+- Initial render.
+- Month navigation.
+- Widget responsiveness.
+- Memory usage where measurable.
+
+Run actual tests.
+
+Do not report tests as successful unless they have been executed.
+
+---
+
+# 20. IMPLEMENTATION AND DELIVERY
+
+Build the actual software.
+
+Do not return only a design description or implementation plan.
+
+Do not create nonfunctional controls.
+
+Do not substitute static mockups for working features.
+
+Implement the project in a coherent, verifiable way.
+
+If the environment cannot implement a native desktop capability, create the correct integration architecture and clearly document the limitation.
+
+Do not falsely claim that browser preview provides native Tauri functionality.
+
+Deliver:
+
+1. Complete source code.
+2. Functional application interface.
+3. Complete calendar engine.
+4. Working theme engine.
+5. Multiple visual styles.
+6. Theme customization studio.
+7. Seasonal and event-based themes.
+8. Independent desktop widget.
+9. Local persistence.
+10. Event management.
+11. Reminder system.
+12. Automated tests.
+13. Tauri 2 integration.
+14. Windows packaging configuration.
+15. Installation and development instructions.
+
+The final Windows application should support offline operation after installation.
+
+---
+
+# 21. FINAL PRODUCT QUALITY STANDARD
+
+The final product must feel like a premium commercial Windows application.
+
+The visual experience must be distinctive, polished and coherent.
+
+The floating desktop widget must be one of the strongest features.
+
+The customization studio must provide meaningful visual freedom.
+
+Seasonal themes must feel thoughtfully art-directed rather than like cheap holiday decorations.
+
+The calendar must prioritize Iranian users and provide accurate Solar Hijri calculations.
+
+Final priority order:
+
+1. Calendar accuracy.
+2. Functional reliability.
+3. Desktop widget reliability.
+4. Visual design quality.
+5. Theme engine correctness.
+6. Performance.
+7. Customization depth.
+8. Extensibility.
+
+Make thoughtful decisions independently.
+
+Avoid unnecessary clarification questions.
+
+Inspect the existing environment before making changes.
+
+Build the application, run the available tests, fix errors, and provide a clear implementation report.
+
+**Build ROOZ as a real, polished, extensible Windows desktop product — not just another calendar interface.**
