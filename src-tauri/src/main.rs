@@ -31,6 +31,7 @@ pub fn run() {
             let menu = Menu::with_items(app, &[&open_main, &show_widget, &hide_widget, &quick_add, &quit])?;
 
             let mut tray_builder = TrayIconBuilder::new()
+                .tooltip("روز (ROOZ) — تقویم ایرانی")
                 .menu(&menu)
                 .on_menu_event(|app, event| match event.id.as_ref() {
                     "open_main" => {

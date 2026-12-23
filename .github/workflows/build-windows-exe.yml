@@ -19,19 +19,18 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
 
       - name: Setup Rust stable
         uses: dtolnay/rust-toolchain@stable
 
       - name: Install frontend dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Run automated tests
         run: npx tsx src/tests/run-tests.ts
 
       - name: Generate Windows app icons (if missing)
-        shell: pwsh
+        shell: powershell
         run: |
           if (-not (Test-Path "src-tauri/icons/icon.ico")) {
             New-Item -ItemType Directory -Force -Path "src-tauri/icons" | Out-Null
@@ -49,15 +48,11 @@ jobs:
             $g.DrawString("R", $font, $fg, (New-Object System.Drawing.RectangleF(0, 0, 512, 512)), $fmt)
             $bmp.Save("src-tauri/icons/icon.png", [System.Drawing.Imaging.ImageFormat]::Png)
             $g.Dispose(); $bmp.Dispose()
-            npx --yes @tauri-apps/cli@2 icon src-tauri/icons/icon.png
+            npx --yes @tauri-apps/cli@2 icon src-tauri/icons/icon.png -o src-tauri/icons
           }
 
       - name: Build Tauri Windows EXE & MSI
-        uses: tauri-apps/tauri-action@v0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          args: --bundles nsis,msi
+        run: npx --yes @tauri-apps/cli@2 build --bundles nsis,msi
 
       - name: Upload EXE installer artifact
         uses: actions/upload-artifact@v4
